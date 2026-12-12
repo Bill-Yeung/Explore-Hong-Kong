@@ -1,19 +1,15 @@
 # Explore Hong Kong
 
-Explore Hong Kong through captivating stories and experiences.  
-Discover the best attractions, food, and adventures shared by travellers.
+A two-person team built this travel guide with HTML, CSS and JavaScript. Visitors can browse Hong Kong attractions, read travel tips and open a form to share their own stories.
 
-This website showcases personal journeys, local insights, and travel highlights to help visitors experience the richness of Hong Kong.
+## Run locally
 
-## Installation
+Open `index.html` in a browser. To serve the site over HTTP, run the following command from the repository root and visit [localhost](http://localhost:8000).
 
-You can view or edit the website using one of the following methods:
+```sh
+python -m http.server 8000
+```
 
-### Path 1: Open Locally
-1. Download the project folder.
-2. Open `index.html` in any web browser.
+## Deployment
 
-### Path 2: Open with a Code Editor
-1. Open the folder in a code editor (e.g., Visual Studio Code).
-2. You can use some extension (e.g., Live server)
-
+Replace `example.com` in `sitemap.xml` with the site domain before publishing.
